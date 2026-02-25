@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cool Coffee Website</title>
+    <!--Bootstrap Icon-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <!--CSS Link-->
+    <link rel="stylesheet" href="aCoffeeWeb.css">
+</head>
+<body>
+    <!--header section-->
+  <header class="header">
+    <a href="#" class="logo">
+        <img src="img/Ifee's_Coffee_logo.png" alt="">
+    </a>
+    <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#products">Products</a>
+        <a href="#review">Review</a>
+        <a href="#contact">Contact</a>
+        <a href="#blogs">Blogs</a>
+    </nav>
+    <div class="icons">
+        <div class="bi bi-search" id="search-btn"></div>
+        <div class="bi bi-cart2" id="cart-btn"></div>
+        <div class="bi bi-list" id="menu-btn"></div>
+    </div>
+
+    <div class="search-form">
+        <input type="search" placeholder="Search..." id="search-box">
+        <label for="search-box" class="bi bi-search"></label>
+    </div>
+
+    <div class="cart-cont">
+       <div class="cart-item">
+        <span class="bi bi-x"></span>
+        <img src="img/coflav2.jpg" alt="">
+        <div class="content">
+            <h3>Original Coffee</h3>
+            <div class="price">&#8358;3,000</div>
+        </div>
+       </div> 
+       <div class="cart-item">
+        <span class="bi bi-x"></span>
+        <img src="img/coflav1.jpg" alt="">
+        <div class="content">
+            <h3>Latte</h3>
+            <div class="price">&#8358;3,500</div>
+        </div>
+       </div> 
+       <div class="cart-item">
+        <span class="bi bi-x"></span>
+        <img src="img/coflav4.jpg" alt="">
+        <div class="content">
+            <h3>Mocha</h3>
+            <div class="price">&#8358;3,500</div>
+        </div>
+       </div> 
+       <div class="cart-item">
+        <span class="bi bi-x"></span>
+        <img src="img/coflav3.jpg" alt="">
+        <div class="content">
+            <h3>Matcha Latte</h3>
+            <div class="price">&#8358;4,000</div>
+        </div>
+       </div> 
+       <a href="#" class="btn">Checkout Now</a>
+    </div>
+  </header>
+
+  <!--Home Section-->
+  <section class="home" id="home">
+    <div class="content">
+        <h3>Fresh Coffee in the Morning</h3>
+        <p>Start your day with a cup of freshly brewed coffee made from the finest beans.
+        Enjoy the rich aroma and bold flavors that will energize your mornings.
+        </p>
+        <a href="#" class="btn">Get Yours Now</a>
+    </div>
+  </section>
+
+  <!--About Section-->
+    <section class="about" id="about">
+    <h1 class="heading">
+        <span>about </span>us</h1>
+    <div class="row">
+        <div class="image"> <img src="img/coffeeimg.jpg" alt=""></div>
+        <div class="content">
+            <h3>Why Choose Us?</h3>
+            <p>At Cool Coffee, we are passionate about delivering the best coffee experience to our customers.
+                Our beans are sourced from sustainable farms and roasted to perfection to bring out their unique flavors.
+                Whether you prefer a classic espresso or a creamy latte, we have something for every coffee lover.
+            </p>
+            <p>Ifee Coffee is everything you need for a perfect morning. We are committed to providing the highest quality coffee and exceptional service to all our customers.</p>
+            <a href="#" class="btn">Learn More</a>
+        </div>
+        </div>
+    </section>
+
+
+    <!--menu-->
+  <section class="menu" id="menu">
+    <h1 class="heading">our <span>menu</span></h1>
+    <div class="box-container">
+
+        <div class="box">
+            <img src="img/coffeeimg2.jpg" alt="">
+            <h3>Latte</h3>
+            <div class="price">&#8358;3,500 <span>&#8358;3,500</span></div>
+            <a href="#" class="btn">add to cart</a>
+        </div>
+
+          <div class="box">
+            <img src="img/coffeeeimg3.jpg" alt="">
+            <h3>Latte</h3>
+            <div class="price">&#8358;3,500 <span>&#8358;3,500</span></div>
+            <a href="#" class="btn">add to cart</a>
+        </div>
+
+          <div class="box">
+            <img src="img/coffeeimg4.jpg" alt="">
+            <h3>Latte</h3>
+            <div class="price">&#8358;3,500 <span>&#8358;3,500</span></div>
+            <a href="#" class="btn">add to cart</a>
+        </div>
+
+          <div class="box">
+            <img src="img/coffeeimg5.jpg" alt="">
+            <h3>Latte</h3>
+            <div class="price">&#8358;3,500 <span>&#8358;3,500</span></div>
+            <a href="#" class="btn">add to cart</a>
+        </div>
+
+          <div class="box">
+            <img src="img/coffeeimg3.jpg" alt="">
+            <h3>Latte</h3>
+            <div class="price">&#8358;3,500 <span>&#8358;3,500</span></div>
+            <a href="#" class="btn">add to cart</a>
+          </div>
+
+          <div class="box">
+            <img src="img/coffee(acc Chai).jpg" alt="">
+            <h3>Latte</h3>
+            <div class="price">&#8358;3,500 <span>&#8358;3,500</span></div>
+            <a href="#" class="btn">add to cart</a>
+          </div>
+    </div>
+  </section>
+
+
+  <!--products Section-->
+  <section class="products" id="products">
+    <h1 class="heading">our <span>products</span></h1>
+    <div class="box-container">
+
+      <!--  <div class="box">
+            <div class="icons">
+                <a href="#" class="bi bi-cart2"></a>
+                <a href="#" class="bi bi-heart"></a>
+                <a href="#" class="bi bi-eye"></a>
+            </div>
+            <div class="image">
+                <img src="" alt="">
+            </div>
+            <div class="content">
+                <h3>fresh coffee</h3>
+                <div class="stars">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                </div>
+                <div class="price">&#8358;3,000 <span>&#8358;4,000</span></div>
+            </div>
+        </div>-->
+
+         <div class="box">
+            <div class="icons">
+                <a href="#" class="bi bi-cart2"></a>
+                <a href="#" class="bi bi-heart-fill"></a>
+                <a href="#" class="bi bi-eye"></a>
+            </div>
+            <div class="image">
+                <img src="img/cofpro1-removebg-preview.png" alt="">
+            </div>
+            <div class="content">
+                <h3>fresh coffee</h3>
+                <div class="stars">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                </div>
+                <div class="price">&#8358;3,000 <span>&#8358;4,000</span></div>
+            </div>
+        </div>
+
+         <div class="box">
+            <div class="icons">
+                <a href="#" class="bi bi-cart2"></a>
+                <a href="#" class="bi bi-heart"></a>
+                <a href="#" class="bi bi-eye"></a>
+            </div>
+            <div class="image">
+                <img src="img/cofprod-removebg-preview.png" alt="">
+            </div>
+            <div class="content">
+                <h3>fresh coffee</h3>
+                <div class="stars">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                </div>
+                <div class="price">&#8358;3,000 <span>&#8358;4,000</span></div>
+            </div>
+        </div>
+
+         <div class="box">
+            <div class="icons">
+                <a href="#" class="bi bi-cart2"></a>
+                <a href="#" class="bi bi-heart"></a>
+                <a href="#" class="bi bi-eye"></a>
+            </div>
+            <div class="image">
+                <img src="img/cofprod2-removebg-preview.png" alt="">
+            </div>
+            <div class="content">
+                <h3>fresh coffee</h3>
+                <div class="stars">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                </div>
+                <div class="price">&#8358;3,000 <span>&#8358;4,000</span></div>
+            </div>
+        </div>
+    </div>
+  </section>
+
+  <!--review-->
+  <section class="review" id="review">
+    <h1 class="heading"> customer's <span>review</span></h1>
+    <div class="box-container">
+
+        <div class="box">
+            <i class="bi bi-quote" style="font-size: 5rem;"></i>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                 Quasi ipsa voluptatem at beatae accusantium ipsum, inventore assumenda deleniti qui necessitatibus odit corrupti earum error
+                 distinctio pariatur voluptatibus eos quas voluptatum?</p>
+            <img src="img/pm4.jpg" alt="" class="user">
+            <h3>Laure Reid</h3>
+            <div class="stars">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                </div>
+        </div>
+
+        <div class="box">
+            <i class="bi bi-quote" style="font-size: 5rem;"></i>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                 Quasi ipsa voluptatem at beatae accusantium ipsum, inventore assumenda deleniti qui necessitatibus odit corrupti earum error
+                 distinctio pariatur voluptatibus eos quas voluptatum?</p>
+            <img src="img/pf6.jpg" alt="" class="user">
+            <h3>Laure Reid</h3>
+            <div class="stars">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                </div>
+        </div>
+        <div class="box">
+            <i class="bi bi-quote" style="font-size: 5rem;"></i>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                 Quasi ipsa voluptatem at beatae accusantium ipsum, inventore assumenda deleniti qui necessitatibus odit corrupti earum error
+                 distinctio pariatur voluptatibus eos quas voluptatum?</p>
+            <img src="img/pf4.jpg" alt="" class="user">
+            <h3>Laure Reid</h3>
+            <div class="stars">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                </div>
+        </div>
+    </div>
+  </section>
+
+
+  <!--Contact Section -->
+  <section class="contact" id="contact">
+    <h1 class="heading"><span>contact</span> us</h1>
+    <div class="row">
+
+     <iframe class="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31522.805826100317!2d7.466842696553306!3d9.031735159841906!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x104e0b840d9bfc69%3A0xc322079c37635417!2sGarki%2C%20Abuja%2C%20Federal%20Capital%20Territory!5e0!3m2!1sen!2sng!4v1769703982515!5m2!1sen!2sng" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+     <form action="">
+        <h3>get in touch</h3>
+        <div class="inputbox">
+            <span class="bi bi-user"></span>
+            <input type="text" placeholder="name">
+        </div>
+        <div class="inputbox">
+            <span class="bi bi-envelope"></span>
+            <input type="email" placeholder="email">
+        </div>
+        <div class="inputbox">
+            <span class="bi bi-phone"></span>
+            <input type="number" placeholder="number">
+        </div>
+        <input type="submit" value="contact now" class="btn">
+     </form>
+    </div>
+  </section>
+
+  <!--Blogs Section-->
+  <section class="blogs" id="blogs">
+    <h1 class="heading">our <span>blogs</span></h1>
+    <div class="box-container">
+        
+        <div class="box">
+            <div class="image">
+                <img src="img/coff3.jpg" alt="">
+            </div>
+            <div class="content">
+                <a href="#" class="title">tasty and refreshing coffee</a>
+                <span>by admin / 23rd february, 2026</span>
+                <p>Lorem ipsum dolor sit amet consectetur, 
+                    adipisicing elit. In, inventore repudiandae fugiat, aspernatur fugit debitis velit provident ad, vitae nesciunt enim iure aliquid? 
+                    Commodi repellat illo ab velit voluptatem sequi.</p>
+                    <a href="#" class="btn">read more</a>
+            </div>
+        </div>
+
+         <div class="box">
+            <div class="image">
+                <img src="img/coff2.jpg" alt="">
+            </div>
+            <div class="content">
+                <a href="#" class="title">tasty and refreshing coffee</a>
+                <span>by admin / 23rd february, 2026</span>
+                <p>Lorem ipsum dolor sit amet consectetur, 
+                    adipisicing elit. In, inventore repudiandae fugiat, aspernatur fugit debitis velit provident ad, vitae nesciunt enim iure aliquid? 
+                    Commodi repellat illo ab velit voluptatem sequi.</p>
+                    <a href="#" class="btn">read more</a>
+            </div>
+        </div>
+
+         <div class="box">
+            <div class="image">
+                <img src="img/coff1.jpg" alt="">
+            </div>
+            <div class="content">
+                <a href="#" class="title">tasty and refreshing coffee</a>
+                <span>by admin / 23rd february, 2026</span>
+                <p>Lorem ipsum dolor sit amet consectetur, 
+                    adipisicing elit. In, inventore repudiandae fugiat, aspernatur fugit debitis velit provident ad, vitae nesciunt enim iure aliquid? 
+                    Commodi repellat illo ab velit voluptatem sequi.</p>
+                    <a href="#" class="btn">read more</a>
+            </div>
+        </div>
+
+    </div>
+  </section>
+
+
+  <!--footer-->
+  <section class="footer">
+  <div class="share">
+    <a href="#" class="bi bi-facebook"></a>
+    <a href="#" class="bi bi-instagram"></a>
+    <a href="#" class="bi bi-linkedin"></a>
+    <a href="#" class="bi bi-twitter"></a>
+    <a href="#" class="bi bi-pinterest"></a>
+  </div>
+  <div class="links">
+    <a href="#">home</a>
+    <a href="#about">about</a>
+    <a href="#menu">menu</a>
+    <a href="#products">products</a>
+    <a href="#review">review</a>
+    <a href="#contact">contact</a>  
+  </div>
+  <div class="credit">created by <span>ifechukwu</span> | all rights reserved</div>
+</section>
+
+
+    <!--JS link-->
+    <script src="aCoffeeWeb.js"></script>
+</body>
+</html>
