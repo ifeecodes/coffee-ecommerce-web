@@ -385,7 +385,7 @@ section{
 .contact .row form .inputbox span{
     color: #fff;
     font-size: 2rem;
-    padding-left: 2rem;
+    padding: 2rem;
 }
 .contact .row form .inputbox input{
     width: 100%;
